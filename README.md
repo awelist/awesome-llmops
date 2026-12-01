@@ -97,6 +97,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[LLamaIndex](https://github.com/jerryjliu/llama_index)** – Connect data sources to LLMs via indexing.
 - **[RAGStack (Haystack)](https://haystack.deepset.ai/)** – Retrieval-augmented generation framework.
 - **[FastChat](https://github.com/lm-sys/FastChat)** – Open platform for serving and fine-tuning chat LLMs.
+- **[Agent Barn](https://github.com/aai-labs/agent-barn)** – Open-source (Apache-2.0) control plane for AI agents: your team talks to agents in Slack, Teams, Telegram, Discord or email, and every conversation, tool call, log and cost is recorded. Runs agent runtimes like Hermes and OpenClaw on your own Kubernetes cluster, deployed with Helm.
 
 ## Tooling Ecosystem
 

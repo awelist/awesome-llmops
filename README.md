@@ -68,6 +68,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[WhyLabs](https://whylabs.ai/)** – Observability for ML and LLM deployments.
 - **[TruLens](https://trulens.org/)** – Feedback loop framework for evaluating and improving LLM apps.
 - **[Heron](https://github.com/Netis/heron)** – Passive, SDK-free observability for LLM and agent traffic with wire-level tracing and topology reconstruction.
+- **[Uncoil](https://uncoil.dev)** – Open-source (MIT) tracing for AI agents and LLM apps: step-by-step runs, the step that failed, and cost per run.
 
 ## Prompt Engineering & Management
 

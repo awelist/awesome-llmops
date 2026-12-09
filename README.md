@@ -65,7 +65,6 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[Arize AI](https://arize.com/)** – LLM monitoring, evaluation, and prompt tracing.
 - **[Opik](https://github.com/comet-ml/opik)** – Open-source LLM observability, evaluation, and tracing platform.
 - **[Latitude](https://github.com/latitude-dev/latitude-llm)** – Open-source, MIT-licensed platform for improving production AI agents: observe traces, search semantically, and track recurring failures as issues.
-- **[WhyLabs](https://whylabs.ai/)** – Observability for ML and LLM deployments.
 - **[TruLens](https://trulens.org/)** – Feedback loop framework for evaluating and improving LLM apps.
 - **[Heron](https://github.com/Netis/heron)** – Passive, SDK-free observability for LLM and agent traffic with wire-level tracing and topology reconstruction.
 
@@ -75,7 +74,6 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide)** – Structured guide to writing effective prompts.
 - **[PromptFoo](https://github.com/promptfoo/promptfoo)** – Compare, test, and evaluate LLM prompts easily.
 - **[Guidance](https://github.com/microsoft/guidance)** – Prompt programming with structured control over model output.
-- **[AgentMark](https://github.com/agentmark-ai/agentmark)** – Git-native platform to author prompts as Markdown, version them in your repo, and evaluate in CI.
 
 ## Data Management
 
@@ -102,7 +100,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 - **[Weights & Biases](https://wandb.ai/)** – Track and visualize model training and performance.
 - **[MLflow](https://mlflow.org/)** – Platform for managing the ML lifecycle.
-- **[PromptLayer](https://github.com/promptlayer/promptlayer-python)** – Middleware for logging and versioning prompt inputs and outputs.
+- **[PromptLayer](https://github.com/MagnivOrg/prompt-layer-library)** – Middleware for logging and versioning prompt inputs and outputs.
 - **[OpenLLM](https://github.com/bentoml/OpenLLM)** – Open-source platform to deploy and manage LLMs in production.
 
 ## Related Awesome Lists

@@ -68,6 +68,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[WhyLabs](https://whylabs.ai/)** – Observability for ML and LLM deployments.
 - **[TruLens](https://trulens.org/)** – Feedback loop framework for evaluating and improving LLM apps.
 - **[Heron](https://github.com/Netis/heron)** – Passive, SDK-free observability for LLM and agent traffic with wire-level tracing and topology reconstruction.
+- **[ctxflow.sh](https://ctxflow.sh/)** – Context observability for AI agents and RAG pipelines: records the document, version and chunk behind each retrieval and flags stale or deleted sources.
 
 ## Prompt Engineering & Management
 

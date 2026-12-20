@@ -107,6 +107,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[PromptLayer](https://github.com/promptlayer/promptlayer-python)** – Middleware for logging and versioning prompt inputs and outputs.
 - **[OpenLLM](https://github.com/bentoml/OpenLLM)** – Open-source platform to deploy and manage LLMs in production.
 - **[Kaeso](https://github.com/logicplanes/kaeso)** – Self-hosted model gateway with request routing, spend limits, and OpenTelemetry trace export.
+- **[ai-panel](https://github.com/ai-dashboad/ai-panel)** – MIT-licensed, self-hosted AI API gateway and token relay written in Go and React, with OpenAI and Anthropic compatibility, multi-upstream key-pool failover, rate limits, and prepaid usage billing.
 
 ## Related Awesome Lists
 

@@ -51,6 +51,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[Helm](https://crfm.stanford.edu/helm/latest/)** – Stanford’s framework for evaluating LLMs across tasks.
 - **[LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness)** – Test harness for LLM evaluation.
 - **[TruLens](https://github.com/truera/trulens)** – LLM observability and feedback tracking.
+- **[FDA MAUDE classification benchmark](https://github.com/GridlineGPU/fda-maude-classification-benchmark)** – Public splits, gold labels, predictions and scorer for coding FDA medical device adverse event reports into event type, device problem, patient problem and medical specialty.
 
 ## Serving & Inference
 

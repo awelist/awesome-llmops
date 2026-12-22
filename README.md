@@ -77,6 +77,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[PromptFoo](https://github.com/promptfoo/promptfoo)** – Compare, test, and evaluate LLM prompts easily.
 - **[Guidance](https://github.com/microsoft/guidance)** – Prompt programming with structured control over model output.
 - **[AgentMark](https://github.com/agentmark-ai/agentmark)** – Git-native platform to author prompts as Markdown, version them in your repo, and evaluate in CI.
+- **[Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver)** – Local, zero-dependency Rust CLI that compresses prompts and context, estimates tokens, and tracks usage budgets to help Claude limits last longer.
 
 ## Data Management
 

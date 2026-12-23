@@ -91,6 +91,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[Rebuff](https://github.com/sail-sg/Rebuff)** – Open-source framework for prompt injection defense.
 - **[Giskard](https://github.com/Giskard-AI/giskard)** – Testing, debugging, and securing LLM applications.
 - **[OpenAI Moderation API](https://platform.openai.com/docs/guides/moderation)** – API for detecting harmful or unsafe content.
+- **[Beacon Firewall](https://beaconfirewall.com)** - Offline prompt-injection firewall for AI agents that checks tool outputs, emails, documents and MCP tool descriptions before the agent acts, about 0.26 ms per check. Free for individual developers, closed-source engine.
 
 ## Platforms & Frameworks
 

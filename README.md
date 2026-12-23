@@ -107,6 +107,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[PromptLayer](https://github.com/promptlayer/promptlayer-python)** – Middleware for logging and versioning prompt inputs and outputs.
 - **[OpenLLM](https://github.com/bentoml/OpenLLM)** – Open-source platform to deploy and manage LLMs in production.
 - **[Kaeso](https://github.com/logicplanes/kaeso)** – Self-hosted model gateway with request routing, spend limits, and OpenTelemetry trace export.
+- **[Health Vietnam MCP](https://healthvietnam.com/en/ai-agent)** – Zero-auth multilingual clinical reference and remote Streamable HTTP MCP server (`https://healthvietnam.com/mcp`, `https://healthvietnam.com/agents.md`) offering 12 read-only tools, 60 validated clinical calculators, and 52 health quizzes across 14 languages.
 -  **[SeasAGI](https://github.com/SeasX/SeasAGI)** – Open-source local LLM gateway that unifies multiple model provider channels behind a single endpoint, with smart routing, session stickiness, cost optimization, observability, and team governance; API keys stay on the local machine.
   
 ## Related Awesome Lists

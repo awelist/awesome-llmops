@@ -108,6 +108,8 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[OpenLLM](https://github.com/bentoml/OpenLLM)** – Open-source platform to deploy and manage LLMs in production.
 - **[Kaeso](https://github.com/logicplanes/kaeso)** – Self-hosted model gateway with request routing, spend limits, and OpenTelemetry trace export.
 -  **[SeasAGI](https://github.com/SeasX/SeasAGI)** – Open-source local LLM gateway that unifies multiple model provider channels behind a single endpoint, with smart routing, session stickiness, cost optimization, observability, and team governance; API keys stay on the local machine.
+- **[Outrun](https://outrun.to/)** – Prepaid OpenAI-compatible AI API with one key for 100+ text, image, video and speech models at published per-model prices.
+
   
 ## Related Awesome Lists
 

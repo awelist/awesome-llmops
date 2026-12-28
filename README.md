@@ -69,6 +69,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[TruLens](https://trulens.org/)** – Feedback loop framework for evaluating and improving LLM apps.
 - **[Heron](https://github.com/Netis/heron)** – Passive, SDK-free observability for LLM and agent traffic with wire-level tracing and topology reconstruction.
 - **[Uncoil](https://uncoil.dev)** – Open-source (MIT) tracing for AI agents and LLM apps: step-by-step runs, the step that failed, and cost per run.
+- **[Agnost AI](https://agnost.ai)** – Evals platform for AI agents in production: an LLM judge checks every conversation from OpenTelemetry traces against plain-English patterns, failures become eval datasets, and experiments run as a CI check on pull requests.
 
 ## Prompt Engineering & Management
 

@@ -44,6 +44,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[PEFT](https://github.com/huggingface/peft)** – Parameter-Efficient Fine-Tuning methods for LLMs.
 - **[LoRA](https://arxiv.org/abs/2106.09685)** – Lightweight fine-tuning strategy for large models.
 - **[Colossal-AI](https://github.com/hpcaitech/ColossalAI)** – Framework for efficient distributed LLM training.
+- **[Gridline](https://gridlinegpu.com)** – Turns the work you do most into a small model you own that continuously improves, scored on your own held-out examples and exportable as safetensors.
 
 ## Evaluation & Benchmarking
 
